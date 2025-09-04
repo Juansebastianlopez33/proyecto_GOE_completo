@@ -1,0 +1,9 @@
+[submodule "front_Pagina"]
+	path = front_Pagina
+	url = https://github.com/Juansebastianlopez33/front_Pagina.git
+[submodule "back_GOE"]
+	path = back_GOE
+	url = https://github.com/Juansebastianlopez33/back_GOE.git
+[submodule "juego_GOE"]
+	path = juego_GOE
+	url = https://github.com/Juansebastianlopez33/juego_GOE.git
